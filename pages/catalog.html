@@ -1,0 +1,31 @@
+---
+permalink: /starcraft/
+layout: null
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Lot directory · Card Lot Share</title>
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+</head>
+<body>
+  <main class="page">
+    <h1>Lot directory</h1>
+    <ul>
+    {%- assign indexes = site.static_files | where: 'name', 'index.html' | sort: 'path' -%}
+    {%- for index in indexes -%}
+      {%- assign path_parts = index.path | remove_first: '/' | split: '/' -%}
+      {%- if path_parts.size == 3 and path_parts[0] == 'lots' -%}
+        {%- assign slug = path_parts[1] -%}
+        {%- assign lot_url = '/lots/' | append: slug | append: '/' -%}
+        <li><a href="{{ lot_url | relative_url | escape }}">{{ slug | escape }}</a></li>
+      {%- endif -%}
+    {%- endfor -%}
+    </ul>
+  </main>
+</body>
+</html>
