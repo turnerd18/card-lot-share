@@ -36,6 +36,40 @@ h1 {
   line-height: 1.5;
 }
 
+.lot-value {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: .3rem clamp(.7rem, 3vw, 1.25rem);
+  max-width: 34rem;
+  margin-bottom: 1.25rem;
+  padding: .85rem 1rem;
+  border: 1px solid #527568;
+  border-radius: .65rem;
+  background: #24483b;
+}
+
+.lot-value-label {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.lot-value-amount {
+  color: #ddfac7;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.lot-value-note {
+  margin: 0;
+  color: #d3e4da;
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
 .marketplace {
   display: inline-flex;
   align-items: center;
