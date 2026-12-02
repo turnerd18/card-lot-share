@@ -1,0 +1,7 @@
+# The directory uses the redirect plugin to publish capitalization aliases.
+# Its shared layout serves the directory directly at each path.
+plugins:
+  - jekyll-redirect-from
+
+redirect_from:
+  json: false
