@@ -6,4 +6,4 @@ Never link to the StarCraft page from any homepage, lot page, navigation, docume
 
 ## Public lot pages
 
-Show the availability and prices relevant to the offer. Keep trade holdback counts, draft lot counts, and the method for updating market prices in private inventory records.
+Publish a single list of cards available for individual sale. Show the card, condition, price, and available quantity. Keep inventory sources, allocations, and pricing methods in private records.

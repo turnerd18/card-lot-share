@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#19372e">
-  <meta name="description" content="Available and trade-only Pokémon cards from Fabulous Starling, with condition-specific reference prices.">
-  <title>Fabulous Starling Pokémon lot · Card Lot Share</title>
+  <meta name="description" content="Pokémon cards from the Fabulous Starling collection, available for individual sale.">
+  <title>Fabulous Starling Pokémon cards · Card Lot Share</title>
   <link rel="stylesheet" href="../../styles.css?v=2">
   <script src="../../sort.js?v=2" defer></script>
   <style>
@@ -15,9 +15,6 @@
     .review-filters label { display: flex; gap: .45rem; align-items: center; font-size: .875rem; font-weight: 650; }
     .review-filters .card-search { align-items: start; flex: 1 1 15rem; flex-direction: column; }
     .review-filters input[type="search"] { width: 100%; min-height: 2.75rem; padding: .45rem .7rem; border: 1px solid #a7b9ae; border-radius: .55rem; font: inherit; font-size: 1rem; color: inherit; }
-    .review-filters .inventory-filter { align-items: start; flex-direction: column; }
-    .inventory-filter select { min-height: 2.75rem; padding: .45rem 1.85rem .45rem .7rem; border: 1px solid #a7b9ae; border-radius: .55rem; background: white; font: inherit; color: inherit; }
-    .stock-status { margin: .3rem 0 0; color: #1d543f; font-size: .8rem; font-weight: 650; }
     .review-filters .difference-filter { min-height: 2.75rem; }
     .card-condition { font-size: .875rem; line-height: 1.35; }
     .card-condition p { margin: 0; }
@@ -33,12 +30,11 @@
 <body>
   <main class="page">
     <header class="lot-header">
-      <h1>Fabulous Starling Pokémon lot</h1>
-      <p class="lot-meta">226 cards · 180 available individually</p>
+      <h1>Fabulous Starling Pokémon cards</h1>
+      <p class="lot-meta">201 cards available</p>
       <div class="lot-value">
         <p class="lot-value-label">Total condition-adjusted reference value</p>
-        <strong class="lot-value-amount">$1,409.16</strong>
-        <p class="lot-value-note">Includes individual stock, trade-only cards, and cards in draft lots.</p>
+        <strong class="lot-value-amount">$1,254.49</strong>
       </div>
     </header>
 
@@ -60,24 +56,14 @@
       <label class="card-search" for="find-card">Find a card
         <input id="find-card" type="search" placeholder="Name, set, or number" autocomplete="off">
       </label>
-      <label class="inventory-filter" for="inventory-status">Inventory
-        <select id="inventory-status" autocomplete="off">
-          <option value="individual" selected>Individual sales and trades (201)</option>
-          <option value="available">Available individually (180)</option>
-          <option value="trade">Trade only (21)</option>
-          <option value="lot-e2-1">Draft lot E2-1 (13)</option>
-          <option value="lot-e3-1">Draft lot E3-1 (12)</option>
-          <option value="all">All cards on this share (226)</option>
-        </select>
-      </label>
       <label class="difference-filter" for="grade-differences">
         <input id="grade-differences" type="checkbox" autocomplete="off"> Grade differences only
       </label>
     </div>
     <p id="no-matches" role="status" hidden>No cards match these filters.</p>
 
-    <ul class="cards" id="cards" role="list" aria-label="Cards in this lot">
-      <li class="card" data-price="524" data-difference="false" data-availability="available">
+    <ul class="cards" id="cards" role="list" aria-label="Cards available for sale">
+      <li class="card" data-price="524" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42387_in_1000x1000.jpg" aria-label="Open stock image of Bulbasaur 044/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42387_in_400x400.jpg" alt="" width="200" height="279" decoding="async">
         </a>
@@ -90,7 +76,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42387?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$5.24 Near Mint market reference for Bulbasaur 044/102 on TCGplayer">$5.24</a>
       </li>
-      <li class="card" data-price="495" data-difference="true" data-availability="available">
+      <li class="card" data-price="495" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/90322_in_1000x1000.jpg" aria-label="Open stock image of Venusaur 3/108">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/90322_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -104,14 +90,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/90322?Language=English&amp;Condition=Moderately+Played&amp;Printing=Holofoil" aria-label="$4.95 Moderately Played market reference for Venusaur 3/108 on TCGplayer">$4.95</a>
       </li>
-      <li class="card" data-price="4998" data-difference="false" data-availability="trade">
+      <li class="card" data-price="4998" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84224_in_1000x1000.jpg" aria-label="Open stock image of Charmeleon 073/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84224_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Charmeleon</h2>
           <p class="card-meta">Expedition<br>#073/165 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -123,7 +108,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Charmeleon+73%2F165+Expedition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="733" data-difference="false" data-availability="available">
+      <li class="card" data-price="733" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42408_in_1000x1000.jpg" aria-label="Open stock image of Squirtle 063/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42408_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -136,14 +121,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42408?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$7.33 Near Mint market reference for Squirtle 063/102 on TCGplayer">$7.33</a>
       </li>
-      <li class="card" data-price="3149" data-difference="false" data-availability="trade">
+      <li class="card" data-price="3149" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/90485_in_1000x1000.jpg" aria-label="Open stock image of Wartortle 092/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/90485_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Wartortle</h2>
           <p class="card-meta">Expedition<br>#092/165 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -155,14 +139,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Wartortle+92%2F165+Expedition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="10970" data-difference="false" data-availability="trade">
+      <li class="card" data-price="10970" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/83890_in_1000x1000.jpg" aria-label="Open stock image of Blastoise 037/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/83890_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Blastoise</h2>
           <p class="card-meta">Expedition<br>#037/165 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -174,7 +157,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Blastoise+37%2F165+Expedition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="118" data-difference="false" data-availability="available">
+      <li class="card" data-price="118" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42388_in_1000x1000.jpg" aria-label="Open stock image of Caterpie 045/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42388_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -187,7 +170,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42388?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.18 Near Mint market reference for Caterpie 045/102 on TCGplayer">$1.18</a>
       </li>
-      <li class="card" data-price="118" data-difference="false" data-availability="available">
+      <li class="card" data-price="118" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42398_in_1000x1000.jpg" aria-label="Open stock image of Metapod 054/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42398_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -200,7 +183,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42398?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.18 Near Mint market reference for Metapod 054/102 on TCGplayer">$1.18</a>
       </li>
-      <li class="card" data-price="163" data-difference="false" data-availability="available">
+      <li class="card" data-price="163" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45136_in_1000x1000.jpg" aria-label="Open stock image of Butterfree 33/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45136_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -213,7 +196,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45136?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.63 Near Mint market reference for Butterfree 33/64 on TCGplayer">$1.63</a>
       </li>
-      <li class="card" data-price="70" data-difference="false" data-availability="available">
+      <li class="card" data-price="70" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42414_in_1000x1000.jpg" aria-label="Open stock image of Weedle 069/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42414_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -226,7 +209,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42414?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.70 Near Mint market reference for Weedle 069/102 on TCGplayer">$0.70</a>
       </li>
-      <li class="card" data-price="45" data-difference="false" data-availability="available">
+      <li class="card" data-price="45" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88048_in_1000x1000.jpg" aria-label="Open stock image of Pidgey 73/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88048_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -239,35 +222,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88048?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.45 Near Mint market reference for Pidgey 73/112 on TCGplayer">$0.45</a>
       </li>
-      <li class="card" data-price="1072" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88614_in_1000x1000.jpg" aria-label="Open stock image of Rattata 128/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/88614_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Rattata</h2>
-          <p class="card-meta">Expedition<br>#128/165 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/88614?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$10.72 Near Mint market reference for Rattata 128/165 on TCGplayer">$10.72</a>
-      </li>
-      <li class="card" data-price="361" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89438_in_1000x1000.jpg" aria-label="Open stock image of Spearow 130/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/89438_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Spearow</h2>
-          <p class="card-meta">Expedition<br>#130/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/89438?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.61 Near Mint market reference for Spearow 130/165 on TCGplayer">$3.61</a>
-      </li>
-      <li class="card" data-price="191" data-difference="false" data-availability="available">
+      <li class="card" data-price="191" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44433_in_1000x1000.jpg" aria-label="Open stock image of Arbok 31/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44433_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -280,14 +235,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44433?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.91 Near Mint market reference for Arbok 31/62 on TCGplayer">$1.91</a>
       </li>
-      <li class="card" data-price="3561" data-difference="false" data-availability="trade">
+      <li class="card" data-price="3561" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88072_in_1000x1000.jpg" aria-label="Open stock image of Pikachu 070/111">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88072_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Pikachu</h2>
           <p class="card-meta">Neo Genesis<br>#070/111 · 1st Edition</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -299,7 +253,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Pikachu+70%2F111+Neo+Genesis+1st+edition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="620" data-difference="false" data-availability="available">
+      <li class="card" data-price="620" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg" aria-label="Open stock image of Pikachu 058/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42402_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -312,14 +266,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42402?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$6.20 Near Mint market reference for Pikachu 058/102 on TCGplayer">$6.20</a>
       </li>
-      <li class="card" data-price="2612" data-difference="true" data-availability="trade">
+      <li class="card" data-price="2612" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42354_in_1000x1000.jpg" aria-label="Open stock image of Raichu 014/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42354_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Raichu</h2>
           <p class="card-meta">Base Set<br>#014/102 · Holofoil</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Moderately Played</strong> <span class="grade-source">Photo review</span></p>
@@ -332,7 +285,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Raichu+14%2F102+Base+Set+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Moderately+Played+(Very+Good)">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="119" data-difference="false" data-availability="available">
+      <li class="card" data-price="119" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42407_in_1000x1000.jpg" aria-label="Open stock image of Sandshrew 062/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42407_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -345,7 +298,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42407?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.19 Near Mint market reference for Sandshrew 062/102 on TCGplayer">$1.19</a>
       </li>
-      <li class="card" data-price="109" data-difference="false" data-availability="available">
+      <li class="card" data-price="109" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_1000x1000.jpg" aria-label="Open stock image of Sandslash 41/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -358,7 +311,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44443?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.09 Near Mint market reference for Sandslash 41/62 on TCGplayer">$1.09</a>
       </li>
-      <li class="card" data-price="39" data-difference="false" data-availability="available">
+      <li class="card" data-price="39" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45160_in_1000x1000.jpg" aria-label="Open stock image of Nidoran F 57/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45160_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -371,7 +324,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45160?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.39 Near Mint market reference for Nidoran F 57/64 on TCGplayer">$0.39</a>
       </li>
-      <li class="card" data-price="51" data-difference="false" data-availability="available">
+      <li class="card" data-price="51" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45143_in_1000x1000.jpg" aria-label="Open stock image of Nidorina 40/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45143_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -384,7 +337,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45143?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.51 Near Mint market reference for Nidorina 40/64 on TCGplayer">$0.51</a>
       </li>
-      <li class="card" data-price="107" data-difference="false" data-availability="available">
+      <li class="card" data-price="107" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42399_in_1000x1000.jpg" aria-label="Open stock image of Nidoran M 055/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42399_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -397,21 +350,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42399?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.07 Near Mint market reference for Nidoran M 055/102 on TCGplayer">$1.07</a>
       </li>
-      <li class="card" data-price="798" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87742_in_1000x1000.jpg" aria-label="Open stock image of Nidorino 055/147">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87742_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Nidorino</h2>
-          <p class="card-meta">Aquapolis<br>#055/147 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87742?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$7.98 Near Mint market reference for Nidorino 055/147 on TCGplayer">$7.98</a>
-      </li>
-      <li class="card" data-price="1605" data-difference="true" data-availability="available">
+      <li class="card" data-price="1605" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42393_in_1000x1000.jpg" aria-label="Open stock image of Clefairy 005/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42393_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -425,7 +364,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42393?Language=English&amp;Condition=Moderately+Played&amp;Printing=Holofoil" aria-label="$16.05 Moderately Played market reference for Clefairy 005/102 on TCGplayer">$16.05</a>
       </li>
-      <li class="card" data-price="91" data-difference="false" data-availability="available">
+      <li class="card" data-price="91" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42413_in_1000x1000.jpg" aria-label="Open stock image of Vulpix 068/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42413_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -438,7 +377,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42413?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.91 Near Mint market reference for Vulpix 068/102 on TCGplayer">$0.91</a>
       </li>
-      <li class="card" data-price="1303" data-difference="false" data-availability="available">
+      <li class="card" data-price="1303" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87769_in_1000x1000.jpg" aria-label="Open stock image of Ninetales 22/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87769_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -451,7 +390,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87769?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$13.03 Near Mint market reference for Ninetales 22/101 on TCGplayer">$13.03</a>
       </li>
-      <li class="card" data-price="96" data-difference="false" data-availability="available">
+      <li class="card" data-price="96" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45157_in_1000x1000.jpg" aria-label="Open stock image of Jigglypuff 54/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45157_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -464,7 +403,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45157?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.96 Near Mint market reference for Jigglypuff 54/64 on TCGplayer">$0.96</a>
       </li>
-      <li class="card" data-price="72" data-difference="false" data-availability="available">
+      <li class="card" data-price="72" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44436_in_1000x1000.jpg" aria-label="Open stock image of Golbat 34/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44436_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -477,14 +416,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44436?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.72 Near Mint market reference for Golbat 34/62 on TCGplayer">$0.72</a>
       </li>
-      <li class="card" data-price="3773" data-difference="true" data-availability="trade">
+      <li class="card" data-price="3773" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84489_in_1000x1000.jpg" aria-label="Open stock image of Crobat (Prime) 84/95">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84489_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Crobat (Prime)</h2>
           <p class="card-meta">Unleashed<br>#84/95 · Holofoil</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Moderately Played</strong> <span class="grade-source">Photo review</span></p>
@@ -497,7 +435,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Crobat+(Prime)+84%2F95+Unleashed+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Moderately+Played+(Very+Good)">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="71" data-difference="false" data-availability="available">
+      <li class="card" data-price="71" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87837_in_1000x1000.jpg" aria-label="Open stock image of Oddish 63/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87837_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -510,7 +448,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87837?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.71 Near Mint market reference for Oddish 63/82 on TCGplayer">$0.71</a>
       </li>
-      <li class="card" data-price="101" data-difference="false" data-availability="available">
+      <li class="card" data-price="101" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45144_in_1000x1000.jpg" aria-label="Open stock image of Parasect 41/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45144_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -523,7 +461,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45144?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.01 Near Mint market reference for Parasect 41/64 on TCGplayer">$1.01</a>
       </li>
-      <li class="card" data-price="47" data-difference="false" data-availability="available">
+      <li class="card" data-price="47" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45166_in_1000x1000.jpg" aria-label="Open stock image of Venonat 63/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45166_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -536,7 +474,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45166?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.47 Near Mint market reference for Venonat 63/64 on TCGplayer">$0.47</a>
       </li>
-      <li class="card" data-price="64" data-difference="false" data-availability="available">
+      <li class="card" data-price="64" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42491_in_1000x1000.jpg" aria-label="Open stock image of Diglett 071/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42491_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -549,21 +487,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42491?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.64 Near Mint market reference for Diglett 071/130 on TCGplayer">$0.64</a>
       </li>
-      <li class="card" data-price="809" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87315_in_1000x1000.jpg" aria-label="Open stock image of Meowth 121/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87315_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Meowth</h2>
-          <p class="card-meta">Expedition<br>#121/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87315?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$8.09 Near Mint market reference for Meowth 121/165 on TCGplayer">$8.09</a>
-      </li>
-      <li class="card" data-price="109" data-difference="false" data-availability="available">
+      <li class="card" data-price="109" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45145_in_1000x1000.jpg" aria-label="Open stock image of Persian 42/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45145_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -576,7 +500,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45145?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.09 Near Mint market reference for Persian 42/64 on TCGplayer">$1.09</a>
       </li>
-      <li class="card" data-price="133" data-difference="false" data-availability="available">
+      <li class="card" data-price="133" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_1000x1000.jpg" aria-label="Open stock image of Golduck 35/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -589,7 +513,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44437?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.33 Near Mint market reference for Golduck 35/62 on TCGplayer">$1.33</a>
       </li>
-      <li class="card" data-price="124" data-difference="false" data-availability="available">
+      <li class="card" data-price="124" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42369_in_1000x1000.jpg" aria-label="Open stock image of Growlithe 028/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42369_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -602,21 +526,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42369?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.24 Near Mint market reference for Growlithe 028/102 on TCGplayer">$1.24</a>
       </li>
-      <li class="card" data-price="1534" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/83579_in_1000x1000.jpg" aria-label="Open stock image of Arcanine 15/100">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/83579_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Arcanine</h2>
-          <p class="card-meta">Sandstorm<br>#15/100 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/83579?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$15.34 Near Mint market reference for Arcanine 15/100 on TCGplayer">$15.34</a>
-      </li>
-      <li class="card" data-price="91" data-difference="false" data-availability="available">
+      <li class="card" data-price="91" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42403_in_1000x1000.jpg" aria-label="Open stock image of Poliwag 059/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42403_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -629,7 +539,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42403?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.91 Near Mint market reference for Poliwag 059/102 on TCGplayer">$0.91</a>
       </li>
-      <li class="card" data-price="807" data-difference="false" data-availability="available">
+      <li class="card" data-price="807" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/107035_in_1000x1000.jpg" aria-label="Open stock image of Poliwhirl 038/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/107035_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -642,7 +552,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/107035?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$8.07 Near Mint market reference for Poliwhirl 038/102 on TCGplayer">$8.07</a>
       </li>
-      <li class="card" data-price="112" data-difference="false" data-availability="available">
+      <li class="card" data-price="112" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42386_in_1000x1000.jpg" aria-label="Open stock image of Abra 043/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42386_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -655,7 +565,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42386?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.12 Near Mint market reference for Abra 043/102 on TCGplayer">$1.12</a>
       </li>
-      <li class="card" data-price="71" data-difference="false" data-availability="available">
+      <li class="card" data-price="71" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86987_in_1000x1000.jpg" aria-label="Open stock image of Machop 59/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/86987_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -668,21 +578,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/86987?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.71 Near Mint market reference for Machop 59/82 on TCGplayer">$0.71</a>
       </li>
-      <li class="card" data-price="812" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86977_in_1000x1000.jpg" aria-label="Open stock image of Machoke 085/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/86977_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Machoke</h2>
-          <p class="card-meta">Expedition<br>#085/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/86977?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$8.12 Near Mint market reference for Machoke 085/165 on TCGplayer">$8.12</a>
-      </li>
-      <li class="card" data-price="44" data-difference="false" data-availability="available">
+      <li class="card" data-price="44" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45152_in_1000x1000.jpg" aria-label="Open stock image of Bellsprout 49/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45152_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -695,7 +591,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45152?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.44 Near Mint market reference for Bellsprout 49/64 on TCGplayer">$0.44</a>
       </li>
-      <li class="card" data-price="181" data-difference="false" data-availability="available">
+      <li class="card" data-price="181" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85311_in_1000x1000.jpg" aria-label="Open stock image of Erika&#39;s Weepinbell 049/132">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85311_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -708,7 +604,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85311?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.81 Near Mint market reference for Erika&#39;s Weepinbell 049/132 on TCGplayer">$1.81</a>
       </li>
-      <li class="card" data-price="45" data-difference="false" data-availability="available">
+      <li class="card" data-price="45" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44458_in_1000x1000.jpg" aria-label="Open stock image of Tentacool 56/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44458_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -721,7 +617,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44458?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.45 Near Mint market reference for Tentacool 56/62 on TCGplayer">$0.45</a>
       </li>
-      <li class="card" data-price="141" data-difference="false" data-availability="available">
+      <li class="card" data-price="141" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44446_in_1000x1000.jpg" aria-label="Open stock image of Tentacruel 44/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44446_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -734,7 +630,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44446?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.41 Near Mint market reference for Tentacruel 44/62 on TCGplayer">$1.41</a>
       </li>
-      <li class="card" data-price="46" data-difference="false" data-availability="available">
+      <li class="card" data-price="46" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44449_in_1000x1000.jpg" aria-label="Open stock image of Geodude 47/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44449_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -747,7 +643,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44449?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.46 Near Mint market reference for Geodude 47/62 on TCGplayer">$0.46</a>
       </li>
-      <li class="card" data-price="105" data-difference="false" data-availability="available">
+      <li class="card" data-price="105" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_1000x1000.jpg" aria-label="Open stock image of Graveler 37/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -760,7 +656,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44439?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.05 Near Mint market reference for Graveler 37/62 on TCGplayer">$1.05</a>
       </li>
-      <li class="card" data-price="202" data-difference="false" data-availability="available">
+      <li class="card" data-price="202" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44438_in_1000x1000.jpg" aria-label="Open stock image of Golem 36/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44438_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -773,21 +669,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44438?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$2.02 Near Mint market reference for Golem 36/62 on TCGplayer">$2.02</a>
       </li>
-      <li class="card" data-price="919" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88284_in_1000x1000.jpg" aria-label="Open stock image of Ponyta 126/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/88284_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Ponyta</h2>
-          <p class="card-meta">Expedition<br>#126/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/88284?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$9.19 Near Mint market reference for Ponyta 126/165 on TCGplayer">$9.19</a>
-      </li>
-      <li class="card" data-price="199" data-difference="false" data-availability="available">
+      <li class="card" data-price="199" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45147_in_1000x1000.jpg" aria-label="Open stock image of Rapidash 44/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45147_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -800,14 +682,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45147?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.99 Near Mint market reference for Rapidash 44/64 on TCGplayer">$1.99</a>
       </li>
-      <li class="card" data-price="2236" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2236" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89323_in_1000x1000.jpg" aria-label="Open stock image of Slowpoke 073/111">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89323_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Slowpoke</h2>
           <p class="card-meta">Neo Genesis<br>#073/111 · 1st Edition</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -819,7 +700,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Slowpoke+73%2F111+Neo+Genesis+1st+edition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="191" data-difference="false" data-availability="available">
+      <li class="card" data-price="191" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44445_in_1000x1000.jpg" aria-label="Open stock image of Slowbro 43/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44445_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -832,7 +713,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44445?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.91 Near Mint market reference for Slowbro 43/62 on TCGplayer">$1.91</a>
       </li>
-      <li class="card" data-price="63" data-difference="false" data-availability="available">
+      <li class="card" data-price="63" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42397_in_1000x1000.jpg" aria-label="Open stock image of Magnemite 053/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42397_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -845,7 +726,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42397?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.63 Near Mint market reference for Magnemite 053/102 on TCGplayer">$0.63</a>
       </li>
-      <li class="card" data-price="71" data-difference="false" data-availability="available">
+      <li class="card" data-price="71" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87102_in_1000x1000.jpg" aria-label="Open stock image of Magneton 27/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87102_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -858,7 +739,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87102?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.71 Near Mint market reference for Magneton 27/112 on TCGplayer">$0.71</a>
       </li>
-      <li class="card" data-price="188" data-difference="false" data-availability="available">
+      <li class="card" data-price="188" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42368_in_1000x1000.jpg" aria-label="Open stock image of Farfetch&#39;d 027/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42368_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -871,7 +752,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42368?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.88 Near Mint market reference for Farfetch&#39;d 027/102 on TCGplayer">$1.88</a>
       </li>
-      <li class="card" data-price="148" data-difference="false" data-availability="available">
+      <li class="card" data-price="148" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42391_in_1000x1000.jpg" aria-label="Open stock image of Doduo 048/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42391_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -884,7 +765,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42391?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.48 Near Mint market reference for Doduo 048/102 on TCGplayer">$1.48</a>
       </li>
-      <li class="card" data-price="51" data-difference="false" data-availability="available">
+      <li class="card" data-price="51" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84849_in_1000x1000.jpg" aria-label="Open stock image of Dodrio 33/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84849_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -897,7 +778,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84849?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.51 Near Mint market reference for Dodrio 33/101 on TCGplayer">$0.51</a>
       </li>
-      <li class="card" data-price="142" data-difference="false" data-availability="available">
+      <li class="card" data-price="142" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42384_in_1000x1000.jpg" aria-label="Open stock image of Seel 041/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42384_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -910,7 +791,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42384?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.42 Near Mint market reference for Seel 041/102 on TCGplayer">$1.42</a>
       </li>
-      <li class="card" data-price="51" data-difference="false" data-availability="available">
+      <li class="card" data-price="51" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44450_in_1000x1000.jpg" aria-label="Open stock image of Grimer 48/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44450_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -923,7 +804,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44450?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.51 Near Mint market reference for Grimer 48/62 on TCGplayer">$0.51</a>
       </li>
-      <li class="card" data-price="40" data-difference="false" data-availability="available">
+      <li class="card" data-price="40" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44456_in_1000x1000.jpg" aria-label="Open stock image of Shellder 54/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44456_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -936,7 +817,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44456?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.40 Near Mint market reference for Shellder 54/62 on TCGplayer">$0.40</a>
       </li>
-      <li class="card" data-price="138" data-difference="false" data-availability="available">
+      <li class="card" data-price="138" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44434_in_1000x1000.jpg" aria-label="Open stock image of Cloyster 32/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44434_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -949,7 +830,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44434?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.38 Near Mint market reference for Cloyster 32/62 on TCGplayer">$1.38</a>
       </li>
-      <li class="card" data-price="199" data-difference="false" data-availability="available">
+      <li class="card" data-price="199" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44435_in_1000x1000.jpg" aria-label="Open stock image of Gastly 33/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44435_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -962,7 +843,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44435?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.99 Near Mint market reference for Gastly 33/62 on TCGplayer">$1.99</a>
       </li>
-      <li class="card" data-price="100" data-difference="false" data-availability="available">
+      <li class="card" data-price="100" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42400_in_1000x1000.jpg" aria-label="Open stock image of Onix 056/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42400_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -975,7 +856,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42400?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.00 Near Mint market reference for Onix 056/102 on TCGplayer">$1.00</a>
       </li>
-      <li class="card" data-price="117" data-difference="false" data-availability="available">
+      <li class="card" data-price="117" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87880_in_1000x1000.jpg" aria-label="Open stock image of Onix 69/109">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87880_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -988,7 +869,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87880?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.17 Near Mint market reference for Onix 69/109 on TCGplayer">$1.17</a>
       </li>
-      <li class="card" data-price="78" data-difference="false" data-availability="available">
+      <li class="card" data-price="78" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42392_in_1000x1000.jpg" aria-label="Open stock image of Drowzee 049/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42392_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1001,7 +882,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42392?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.78 Near Mint market reference for Drowzee 049/102 on TCGplayer">$0.78</a>
       </li>
-      <li class="card" data-price="52" data-difference="false" data-availability="available">
+      <li class="card" data-price="52" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44453_in_1000x1000.jpg" aria-label="Open stock image of Krabby 51/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44453_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1014,7 +895,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44453?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.52 Near Mint market reference for Krabby 51/62 on TCGplayer">$0.52</a>
       </li>
-      <li class="card" data-price="93" data-difference="false" data-availability="available">
+      <li class="card" data-price="93" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44440_in_1000x1000.jpg" aria-label="Open stock image of Kingler 38/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44440_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1027,7 +908,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44440?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.93 Near Mint market reference for Kingler 38/62 on TCGplayer">$0.93</a>
       </li>
-      <li class="card" data-price="45" data-difference="false" data-availability="available">
+      <li class="card" data-price="45" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45155_in_1000x1000.jpg" aria-label="Open stock image of Exeggcute 52/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45155_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1040,7 +921,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45155?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.45 Near Mint market reference for Exeggcute 52/64 on TCGplayer">$0.45</a>
       </li>
-      <li class="card" data-price="153" data-difference="false" data-availability="available">
+      <li class="card" data-price="153" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45138_in_1000x1000.jpg" aria-label="Open stock image of Exeggutor 35/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45138_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1053,7 +934,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45138?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.53 Near Mint market reference for Exeggutor 35/64 on TCGplayer">$1.53</a>
       </li>
-      <li class="card" data-price="156" data-difference="false" data-availability="available">
+      <li class="card" data-price="156" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45153_in_1000x1000.jpg" aria-label="Open stock image of Cubone 50/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45153_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1066,7 +947,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45153?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.56 Near Mint market reference for Cubone 50/64 on TCGplayer">$1.56</a>
       </li>
-      <li class="card" data-price="180" data-difference="false" data-availability="available">
+      <li class="card" data-price="180" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45142_in_1000x1000.jpg" aria-label="Open stock image of Marowak 39/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45142_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1079,21 +960,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45142?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.80 Near Mint market reference for Marowak 39/64 on TCGplayer">$1.80</a>
       </li>
-      <li class="card" data-price="1200" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86104_in_1000x1000.jpg" aria-label="Open stock image of Hitmonlee 081/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/86104_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Hitmonlee</h2>
-          <p class="card-meta">Expedition<br>#081/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/86104?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$12.00 Near Mint market reference for Hitmonlee 081/165 on TCGplayer">$12.00</a>
-      </li>
-      <li class="card" data-price="204" data-difference="false" data-availability="available">
+      <li class="card" data-price="204" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45141_in_1000x1000.jpg" aria-label="Open stock image of Lickitung 38/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45141_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1106,7 +973,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45141?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$2.04 Near Mint market reference for Lickitung 38/64 on TCGplayer">$2.04</a>
       </li>
-      <li class="card" data-price="156" data-difference="false" data-availability="available">
+      <li class="card" data-price="156" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_1000x1000.jpg" aria-label="Open stock image of Weezing 45/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1119,7 +986,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44447?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.56 Near Mint market reference for Weezing 45/62 on TCGplayer">$1.56</a>
       </li>
-      <li class="card" data-price="44" data-difference="false" data-availability="available">
+      <li class="card" data-price="44" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45164_in_1000x1000.jpg" aria-label="Open stock image of Rhyhorn 61/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45164_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1132,7 +999,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45164?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.44 Near Mint market reference for Rhyhorn 61/64 on TCGplayer">$0.44</a>
       </li>
-      <li class="card" data-price="125" data-difference="false" data-availability="available">
+      <li class="card" data-price="125" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45148_in_1000x1000.jpg" aria-label="Open stock image of Rhydon 45/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45148_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1145,21 +1012,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45148?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.25 Near Mint market reference for Rhydon 45/64 on TCGplayer">$1.25</a>
       </li>
-      <li class="card" data-price="837" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84171_in_1000x1000.jpg" aria-label="Open stock image of Chansey 069/147">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/84171_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Chansey</h2>
-          <p class="card-meta">Aquapolis<br>#069/147 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/84171?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$8.37 Near Mint market reference for Chansey 069/147 on TCGplayer">$8.37</a>
-      </li>
-      <li class="card" data-price="130" data-difference="false" data-availability="available">
+      <li class="card" data-price="130" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42411_in_1000x1000.jpg" aria-label="Open stock image of Tangela 066/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42411_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1172,7 +1025,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42411?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.30 Near Mint market reference for Tangela 066/102 on TCGplayer">$1.30</a>
       </li>
-      <li class="card" data-price="1147" data-difference="true" data-availability="available">
+      <li class="card" data-price="1147" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45131_in_1000x1000.jpg" aria-label="Open stock image of Kangaskhan 05/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45131_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1186,7 +1039,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45131?Language=English&amp;Condition=Lightly+Played&amp;Printing=Unlimited+Holofoil" aria-label="$11.47 Lightly Played market reference for Kangaskhan 05/64 on TCGplayer">$11.47</a>
       </li>
-      <li class="card" data-price="49" data-difference="false" data-availability="available">
+      <li class="card" data-price="49" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44451_in_1000x1000.jpg" aria-label="Open stock image of Horsea 49/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44451_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1199,7 +1052,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44451?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.49 Near Mint market reference for Horsea 49/62 on TCGplayer">$0.49</a>
       </li>
-      <li class="card" data-price="112" data-difference="false" data-availability="available">
+      <li class="card" data-price="112" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44444_in_1000x1000.jpg" aria-label="Open stock image of Seadra 42/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44444_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1212,7 +1065,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44444?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.12 Near Mint market reference for Seadra 42/62 on TCGplayer">$1.12</a>
       </li>
-      <li class="card" data-price="46" data-difference="false" data-availability="available">
+      <li class="card" data-price="46" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45156_in_1000x1000.jpg" aria-label="Open stock image of Goldeen 53/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45156_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1225,7 +1078,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45156?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.46 Near Mint market reference for Goldeen 53/64 on TCGplayer">$0.46</a>
       </li>
-      <li class="card" data-price="121" data-difference="false" data-availability="available">
+      <li class="card" data-price="121" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45149_in_1000x1000.jpg" aria-label="Open stock image of Seaking 46/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45149_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1238,7 +1091,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45149?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.21 Near Mint market reference for Seaking 46/64 on TCGplayer">$1.21</a>
       </li>
-      <li class="card" data-price="72" data-difference="false" data-availability="available">
+      <li class="card" data-price="72" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42410_in_1000x1000.jpg" aria-label="Open stock image of Staryu 065/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42410_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1251,7 +1104,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42410?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.72 Near Mint market reference for Staryu 065/102 on TCGplayer">$0.72</a>
       </li>
-      <li class="card" data-price="122" data-difference="false" data-availability="available">
+      <li class="card" data-price="122" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_1000x1000.jpg" aria-label="Open stock image of Omastar 40/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1264,7 +1117,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44442?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.22 Near Mint market reference for Omastar 40/62 on TCGplayer">$1.22</a>
       </li>
-      <li class="card" data-price="22" data-difference="false" data-availability="available">
+      <li class="card" data-price="22" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/92179_in_1000x1000.jpg" aria-label="Open stock image of Magmar 10/111">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/92179_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1277,7 +1130,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/92179?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.22 Near Mint market reference for Magmar 10/111 on TCGplayer">$0.22</a>
       </li>
-      <li class="card" data-price="515" data-difference="false" data-availability="available">
+      <li class="card" data-price="515" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84665_in_1000x1000.jpg" aria-label="Open stock image of Dark Vaporeon 45/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84665_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1290,7 +1143,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84665?Language=English&amp;Condition=Lightly+Played&amp;Printing=Unlimited" aria-label="$5.15 Lightly Played market reference for Dark Vaporeon 45/82 on TCGplayer">$5.15</a>
       </li>
-      <li class="card" data-price="139" data-difference="false" data-availability="available">
+      <li class="card" data-price="139" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45150_in_1000x1000.jpg" aria-label="Open stock image of Tauros 47/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45150_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1303,7 +1156,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45150?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.39 Near Mint market reference for Tauros 47/64 on TCGplayer">$1.39</a>
       </li>
-      <li class="card" data-price="316" data-difference="false" data-availability="available">
+      <li class="card" data-price="316" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42377_in_1000x1000.jpg" aria-label="Open stock image of Magikarp 035/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42377_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1316,7 +1169,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42377?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.16 Near Mint market reference for Magikarp 035/102 on TCGplayer">$3.16</a>
       </li>
-      <li class="card" data-price="1734" data-difference="true" data-availability="available">
+      <li class="card" data-price="1734" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42404_in_1000x1000.jpg" aria-label="Open stock image of Gyarados 006/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42404_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1330,7 +1183,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42404?Language=English&amp;Condition=Moderately+Played&amp;Printing=Holofoil" aria-label="$17.34 Moderately Played market reference for Gyarados 006/102 on TCGplayer">$17.34</a>
       </li>
-      <li class="card" data-price="927" data-difference="false" data-availability="available">
+      <li class="card" data-price="927" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/106527_in_1000x1000.jpg" aria-label="Open stock image of Lapras 25/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/106527_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1343,7 +1196,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/106527?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$9.27 Near Mint market reference for Lapras 25/62 on TCGplayer">$9.27</a>
       </li>
-      <li class="card" data-price="1436" data-difference="false" data-availability="available">
+      <li class="card" data-price="1436" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44426_in_1000x1000.jpg" aria-label="Open stock image of Ditto 18/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44426_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1356,7 +1209,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44426?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$14.36 Near Mint market reference for Ditto 18/62 on TCGplayer">$14.36</a>
       </li>
-      <li class="card" data-price="122" data-difference="false" data-availability="available">
+      <li class="card" data-price="122" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_1000x1000.jpg" aria-label="Open stock image of Omastar 40/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1369,7 +1222,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44442?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.22 Near Mint market reference for Omastar 40/62 on TCGplayer">$1.22</a>
       </li>
-      <li class="card" data-price="385" data-difference="false" data-availability="available">
+      <li class="card" data-price="385" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85078_in_1000x1000.jpg" aria-label="Open stock image of Eevee 55/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85078_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1382,7 +1235,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85078?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$3.85 Near Mint market reference for Eevee 55/82 on TCGplayer">$3.85</a>
       </li>
-      <li class="card" data-price="229" data-difference="false" data-availability="available">
+      <li class="card" data-price="229" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45154_in_1000x1000.jpg" aria-label="Open stock image of Eevee 51/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45154_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1395,7 +1248,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45154?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$2.29 Near Mint market reference for Eevee 51/64 on TCGplayer">$2.29</a>
       </li>
-      <li class="card" data-price="124" data-difference="false" data-availability="available">
+      <li class="card" data-price="124" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/92260_in_1000x1000.jpg" aria-label="Open stock image of Eevee 80/111">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/92260_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1408,7 +1261,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/92260?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.24 Near Mint market reference for Eevee 80/111 on TCGplayer">$1.24</a>
       </li>
-      <li class="card" data-price="294" data-difference="false" data-availability="available">
+      <li class="card" data-price="294" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42381_in_1000x1000.jpg" aria-label="Open stock image of Porygon 039/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42381_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1421,21 +1274,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42381?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.94 Near Mint market reference for Porygon 039/102 on TCGplayer">$2.94</a>
       </li>
-      <li class="card" data-price="1387" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88307_in_1000x1000.jpg" aria-label="Open stock image of Porygon 103b/147">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/88307_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Porygon</h2>
-          <p class="card-meta">Aquapolis<br>#103b/147 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/88307?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$13.87 Near Mint market reference for Porygon 103b/147 on TCGplayer">$13.87</a>
-      </li>
-      <li class="card" data-price="110" data-difference="false" data-availability="available">
+      <li class="card" data-price="110" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44454_in_1000x1000.jpg" aria-label="Open stock image of Omanyte 52/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44454_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1448,7 +1287,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44454?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.10 Near Mint market reference for Omanyte 52/62 on TCGplayer">$1.10</a>
       </li>
-      <li class="card" data-price="122" data-difference="false" data-availability="available">
+      <li class="card" data-price="122" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_1000x1000.jpg" aria-label="Open stock image of Omastar 40/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44442_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1461,7 +1300,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44442?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.22 Near Mint market reference for Omastar 40/62 on TCGplayer">$1.22</a>
       </li>
-      <li class="card" data-price="190" data-difference="false" data-availability="available">
+      <li class="card" data-price="190" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44452_in_1000x1000.jpg" aria-label="Open stock image of Kabuto 50/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44452_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1474,14 +1313,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44452?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.90 Near Mint market reference for Kabuto 50/62 on TCGplayer">$1.90</a>
       </li>
-      <li class="card" data-price="2223" data-difference="true" data-availability="trade">
+      <li class="card" data-price="2223" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/106525_in_1000x1000.jpg" aria-label="Open stock image of Kabutops 09/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/106525_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Kabutops</h2>
           <p class="card-meta">Fossil<br>#09/62 · Unlimited Holofoil</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Lightly Played</strong> <span class="grade-source">Photo review</span></p>
@@ -1494,7 +1332,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Kabutops+9%2F62+Fossil+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Lightly+Played+(Excellent)">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="1085" data-difference="false" data-availability="available">
+      <li class="card" data-price="1085" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84582_in_1000x1000.jpg" aria-label="Open stock image of Dark Dragonair 31/109">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84582_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1507,7 +1345,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84582?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$10.85 Near Mint market reference for Dark Dragonair 31/109 on TCGplayer">$10.85</a>
       </li>
-      <li class="card" data-price="165" data-difference="false" data-availability="available">
+      <li class="card" data-price="165" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/106532_in_1000x1000.jpg" aria-label="Open stock image of Zapdos 30/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/106532_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1520,14 +1358,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/106532?Language=English&amp;Condition=Damaged&amp;Printing=Unlimited" aria-label="$1.65 Damaged market reference for Zapdos 30/62 on TCGplayer">$1.65</a>
       </li>
-      <li class="card" data-price="11792" data-difference="false" data-availability="trade">
+      <li class="card" data-price="11792" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84898_in_1000x1000.jpg" aria-label="Open stock image of Dragonair 075/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84898_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Dragonair</h2>
           <p class="card-meta">Expedition<br>#075/165 · Reverse Holofoil</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Lightly Played</strong> <span class="grade-source">Photo review</span></p>
@@ -1539,14 +1376,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Dragonair+75%2F165+Expedition+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Lightly+Played+(Excellent)">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="4006" data-difference="true" data-availability="trade">
+      <li class="card" data-price="4006" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/107013_in_1000x1000.jpg" aria-label="Open stock image of Dragonair 018/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/107013_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Dragonair</h2>
           <p class="card-meta">Base Set (Shadowless)<br>#018/102 · Unlimited</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Lightly Played</strong> <span class="grade-source">Photo review</span></p>
@@ -1559,7 +1395,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Dragonair+18%2F102+Base+Set+(Shadowless)&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Lightly+Played+(Excellent)">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="206" data-difference="false" data-availability="available">
+      <li class="card" data-price="206" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84641_in_1000x1000.jpg" aria-label="Open stock image of Dark Primeape 43/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84641_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1572,7 +1408,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84641?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$2.06 Near Mint market reference for Dark Primeape 43/82 on TCGplayer">$2.06</a>
       </li>
-      <li class="card" data-price="98" data-difference="false" data-availability="available">
+      <li class="card" data-price="98" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88040_in_1000x1000.jpg" aria-label="Open stock image of Pidgeotto 45/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88040_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1585,7 +1421,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88040?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.98 Near Mint market reference for Pidgeotto 45/112 on TCGplayer">$0.98</a>
       </li>
-      <li class="card" data-price="220" data-difference="false" data-availability="available">
+      <li class="card" data-price="220" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/83582_in_1000x1000.jpg" aria-label="Open stock image of Arcanine 18/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/83582_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1598,7 +1434,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/83582?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.20 Near Mint market reference for Arcanine 18/112 on TCGplayer">$2.20</a>
       </li>
-      <li class="card" data-price="948" data-difference="false" data-availability="available">
+      <li class="card" data-price="948" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85782_in_1000x1000.jpg" aria-label="Open stock image of Gloom 35/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85782_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1611,14 +1447,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85782?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$9.48 Near Mint market reference for Gloom 35/101 on TCGplayer">$9.48</a>
       </li>
-      <li class="card" data-price="4062" data-difference="false" data-availability="trade">
+      <li class="card" data-price="4062" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86493_in_1000x1000.jpg" aria-label="Open stock image of Koffing 61/109">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/86493_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Koffing</h2>
           <p class="card-meta">Team Rocket Returns<br>#61/109 · Stamped Reverse Holofoil</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -1630,7 +1465,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Koffing+61%2F109+Team+Rocket+Returns+stamped+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="1600" data-difference="false" data-availability="available">
+      <li class="card" data-price="1600" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84651_in_1000x1000.jpg" aria-label="Open stock image of Dark Sandslash 18/109">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84651_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1643,7 +1478,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84651?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$16.00 Near Mint market reference for Dark Sandslash 18/109 on TCGplayer">$16.00</a>
       </li>
-      <li class="card" data-price="486" data-difference="false" data-availability="available">
+      <li class="card" data-price="486" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87045_in_1000x1000.jpg" aria-label="Open stock image of Magmar 44/109">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87045_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1656,14 +1491,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87045?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$4.86 Near Mint market reference for Magmar 44/109 on TCGplayer">$4.86</a>
       </li>
-      <li class="card" data-price="2795" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2795" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg" aria-label="Open stock image of Entei 34/53">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Entei</h2>
           <p class="card-meta">WoTC Promo<br>#34/53 · Reverse Holofoil · Copy 1 of 5</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Group front photo only</span></p>
@@ -1675,14 +1509,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Entei+34%2F53+Wizards+Black+Star+Promo+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="2795" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2795" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg" aria-label="Open stock image of Entei 34/53">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Entei</h2>
           <p class="card-meta">WoTC Promo<br>#34/53 · Reverse Holofoil · Copy 2 of 5</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Group front photo only</span></p>
@@ -1694,14 +1527,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Entei+34%2F53+Wizards+Black+Star+Promo+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="2795" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2795" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg" aria-label="Open stock image of Entei 34/53">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Entei</h2>
           <p class="card-meta">WoTC Promo<br>#34/53 · Reverse Holofoil · Copy 3 of 5</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Group front photo only</span></p>
@@ -1713,14 +1545,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Entei+34%2F53+Wizards+Black+Star+Promo+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="2795" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2795" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg" aria-label="Open stock image of Entei 34/53">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Entei</h2>
           <p class="card-meta">WoTC Promo<br>#34/53 · Reverse Holofoil · Copy 4 of 5</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Group front photo only</span></p>
@@ -1732,14 +1563,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Entei+34%2F53+Wizards+Black+Star+Promo+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="2795" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2795" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg" aria-label="Open stock image of Entei 34/53">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85270_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Entei</h2>
           <p class="card-meta">WoTC Promo<br>#34/53 · Reverse Holofoil · Copy 5 of 5</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Group front photo only</span></p>
@@ -1751,7 +1581,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Entei+34%2F53+Wizards+Black+Star+Promo+reverse+holo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="259" data-difference="false" data-availability="available">
+      <li class="card" data-price="259" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_1000x1000.jpg" aria-label="Open stock image of Kadabra 032/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1764,7 +1594,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42374?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.59 Near Mint market reference for Kadabra 032/102 on TCGplayer">$2.59</a>
       </li>
-      <li class="card" data-price="133" data-difference="false" data-availability="available">
+      <li class="card" data-price="133" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_1000x1000.jpg" aria-label="Open stock image of Golduck 35/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1777,7 +1607,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44437?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.33 Near Mint market reference for Golduck 35/62 on TCGplayer">$1.33</a>
       </li>
-      <li class="card" data-price="86" data-difference="false" data-availability="available">
+      <li class="card" data-price="86" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89532_in_1000x1000.jpg" aria-label="Open stock image of Starmie 49/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89532_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1790,7 +1620,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89532?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.86 Near Mint market reference for Starmie 49/101 on TCGplayer">$0.86</a>
       </li>
-      <li class="card" data-price="86" data-difference="false" data-availability="available">
+      <li class="card" data-price="86" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89532_in_1000x1000.jpg" aria-label="Open stock image of Starmie 49/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89532_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1803,7 +1633,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89532?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.86 Near Mint market reference for Starmie 49/101 on TCGplayer">$0.86</a>
       </li>
-      <li class="card" data-price="63" data-difference="false" data-availability="available">
+      <li class="card" data-price="63" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/90770_in_1000x1000.jpg" aria-label="Open stock image of Zubat 83/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/90770_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1816,7 +1646,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/90770?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.63 Near Mint market reference for Zubat 83/101 on TCGplayer">$0.63</a>
       </li>
-      <li class="card" data-price="119" data-difference="false" data-availability="available">
+      <li class="card" data-price="119" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_1000x1000.jpg" aria-label="Open stock image of Golbat 36/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1829,7 +1659,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85793?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.19 Near Mint market reference for Golbat 36/101 on TCGplayer">$1.19</a>
       </li>
-      <li class="card" data-price="109" data-difference="false" data-availability="available">
+      <li class="card" data-price="109" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_1000x1000.jpg" aria-label="Open stock image of Sandslash 41/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1842,14 +1672,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44443?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.09 Near Mint market reference for Sandslash 41/62 on TCGplayer">$1.09</a>
       </li>
-      <li class="card" data-price="2675" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2675" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86024_in_1000x1000.jpg" aria-label="Open stock image of Haunter 080/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/86024_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Haunter</h2>
           <p class="card-meta">Expedition<br>#080/165 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -1861,7 +1690,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Haunter+80%2F165+Expedition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="138" data-difference="false" data-availability="available">
+      <li class="card" data-price="138" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44434_in_1000x1000.jpg" aria-label="Open stock image of Cloyster 32/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44434_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1874,7 +1703,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44434?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.38 Near Mint market reference for Cloyster 32/62 on TCGplayer">$1.38</a>
       </li>
-      <li class="card" data-price="532" data-difference="false" data-availability="available">
+      <li class="card" data-price="532" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42357_in_1000x1000.jpg" aria-label="Open stock image of Beedrill 017/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42357_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1887,7 +1716,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42357?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$5.32 Near Mint market reference for Beedrill 017/102 on TCGplayer">$5.32</a>
       </li>
-      <li class="card" data-price="44" data-difference="false" data-availability="available">
+      <li class="card" data-price="44" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88971_in_1000x1000.jpg" aria-label="Open stock image of Scolipede 53/146">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88971_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1900,7 +1729,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88971?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.44 Near Mint market reference for Scolipede 53/146 on TCGplayer">$0.44</a>
       </li>
-      <li class="card" data-price="156" data-difference="false" data-availability="available">
+      <li class="card" data-price="156" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_1000x1000.jpg" aria-label="Open stock image of Weezing 45/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1913,7 +1742,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44447?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.56 Near Mint market reference for Weezing 45/62 on TCGplayer">$1.56</a>
       </li>
-      <li class="card" data-price="163" data-difference="false" data-availability="available">
+      <li class="card" data-price="163" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/121204_in_1000x1000.jpg" aria-label="Open stock image of Magearna EX 75/114">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/121204_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1926,14 +1755,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/121204?Language=English&amp;Condition=Near+Mint&amp;Printing=Holofoil" aria-label="$1.63 Near Mint market reference for Magearna EX 75/114 on TCGplayer">$1.63</a>
       </li>
-      <li class="card" data-price="2302" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2302" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85990_in_1000x1000.jpg" aria-label="Open stock image of Gyarados 32/97">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85990_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Gyarados</h2>
           <p class="card-meta">Dragon<br>#32/97 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -1945,7 +1773,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Gyarados+32%2F97+Dragon&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="1051" data-difference="true" data-availability="available">
+      <li class="card" data-price="1051" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85639_in_1000x1000.jpg" aria-label="Open stock image of Gardevoir RC10/RC25">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85639_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1959,21 +1787,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85639?Language=English&amp;Condition=Lightly+Played&amp;Printing=Holofoil" aria-label="$10.51 Lightly Played market reference for Gardevoir RC10/RC25 on TCGplayer">$10.51</a>
       </li>
-      <li class="card" data-price="928" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85888_in_1000x1000.jpg" aria-label="Open stock image of Graveler 079/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/85888_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Graveler</h2>
-          <p class="card-meta">Expedition<br>#079/165 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/85888?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$9.28 Near Mint market reference for Graveler 079/165 on TCGplayer">$9.28</a>
-      </li>
-      <li class="card" data-price="78" data-difference="false" data-availability="available">
+      <li class="card" data-price="78" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88747_in_1000x1000.jpg" aria-label="Open stock image of Rhyperior 62/146">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88747_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -1986,14 +1800,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88747?Language=English&amp;Condition=Near+Mint&amp;Printing=Holofoil" aria-label="$0.78 Near Mint market reference for Rhyperior 62/146 on TCGplayer">$0.78</a>
       </li>
-      <li class="card" data-price="2695" data-difference="false" data-availability="trade">
+      <li class="card" data-price="2695" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85415_in_1000x1000.jpg" aria-label="Open stock image of Feraligatr 046/165">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85415_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Feraligatr</h2>
           <p class="card-meta">Expedition<br>#046/165 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -2005,7 +1818,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Feraligatr+46%2F165+Expedition&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="346" data-difference="false" data-availability="available">
+      <li class="card" data-price="346" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89829_in_1000x1000.jpg" aria-label="Open stock image of Team Magma&#39;s Houndoom 34/95">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89829_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2018,21 +1831,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89829?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.46 Near Mint market reference for Team Magma&#39;s Houndoom 34/95 on TCGplayer">$3.46</a>
       </li>
-      <li class="card" data-price="316" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89237_in_1000x1000.jpg" aria-label="Open stock image of Skarmory 21/97">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/89237_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Skarmory</h2>
-          <p class="card-meta">Dragon<br>#21/97 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/89237?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.16 Near Mint market reference for Skarmory 21/97 on TCGplayer">$3.16</a>
-      </li>
-      <li class="card" data-price="237" data-difference="false" data-availability="available">
+      <li class="card" data-price="237" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/95967_in_1000x1000.jpg" aria-label="Open stock image of Nidoqueen (Omega) 69/160">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/95967_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2045,21 +1844,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/95967?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.37 Near Mint market reference for Nidoqueen (Omega) 69/160 on TCGplayer">$2.37</a>
       </li>
-      <li class="card" data-price="52" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/83692_in_1000x1000.jpg" aria-label="Open stock image of Bagon 49/97">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/83692_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Bagon</h2>
-          <p class="card-meta">Dragon<br>#49/97 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/83692?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.52 Near Mint market reference for Bagon 49/97 on TCGplayer">$0.52</a>
-      </li>
-      <li class="card" data-price="495" data-difference="false" data-availability="available">
+      <li class="card" data-price="495" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89123_in_1000x1000.jpg" aria-label="Open stock image of Shelgon 41/97">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89123_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2072,21 +1857,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89123?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$4.95 Near Mint market reference for Shelgon 41/97 on TCGplayer">$4.95</a>
       </li>
-      <li class="card" data-price="404" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88896_in_1000x1000.jpg" aria-label="Open stock image of Salamence 19/97">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/88896_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Salamence</h2>
-          <p class="card-meta">Dragon<br>#19/97 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/88896?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$4.04 Near Mint market reference for Salamence 19/97 on TCGplayer">$4.04</a>
-      </li>
-      <li class="card" data-price="85" data-difference="false" data-availability="available">
+      <li class="card" data-price="85" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89834_in_1000x1000.jpg" aria-label="Open stock image of Team Magma&#39;s Lairon 36/95">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89834_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2099,70 +1870,13 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89834?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.85 Near Mint market reference for Team Magma&#39;s Lairon 36/95 on TCGplayer">$0.85</a>
       </li>
-      <li class="card" data-price="70" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg" aria-label="Open stock image of Electrike 53/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/85130_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Electrike</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#53/109 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/85130?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.70 Near Mint market reference for Electrike 53/109 on TCGplayer">$0.70</a>
-      </li>
-      <li class="card" data-price="218" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85935_in_1000x1000.jpg" aria-label="Open stock image of Grovyle 31/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/85935_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Grovyle</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#31/109 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/85935?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.18 Near Mint market reference for Grovyle 31/109 on TCGplayer">$2.18</a>
-      </li>
-      <li class="card" data-price="152" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84400_in_1000x1000.jpg" aria-label="Open stock image of Combusken 27/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/84400_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Combusken</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#27/109 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/84400?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.52 Near Mint market reference for Combusken 27/109 on TCGplayer">$1.52</a>
-      </li>
-      <li class="card" data-price="206" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg" aria-label="Open stock image of Marshtomp 40/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87232_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Marshtomp</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#40/109 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87232?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.06 Near Mint market reference for Marshtomp 40/109 on TCGplayer">$2.06</a>
-      </li>
-      <li class="card" data-price="6317" data-difference="false" data-availability="trade">
+      <li class="card" data-price="6317" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/126211_in_1000x1000.jpg" aria-label="Open stock image of Meowth (Gold Border Promo) 56/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/126211_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Meowth (Gold Border Promo)</h2>
           <p class="card-meta">Miscellaneous Cards &amp; Products<br>#56/64 · Normal</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -2174,14 +1888,13 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Meowth+56%2F64+Fruit+Roll-Ups+Gold+Border+Promo&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="3179" data-difference="false" data-availability="trade">
+      <li class="card" data-price="3179" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/107017_in_1000x1000.jpg" aria-label="Open stock image of Pidgeotto 022/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/107017_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
         <div>
           <h2 class="card-name">Pidgeotto</h2>
           <p class="card-meta">Base Set (Shadowless)<br>#022/102 · Unlimited</p>
-          <p class="stock-status">Trade only</p>
         </div>
         <div class="card-condition">
           <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
@@ -2193,35 +1906,7 @@
           <a class="sold-search" href="https://www.ebay.com/sch/i.html?_nkw=Pidgeotto+22%2F102+Base+Set+(Shadowless)&amp;_sacat=183454&amp;LH_Sold=1&amp;LH_Complete=1&amp;Graded=No&amp;Finish=Regular&amp;Card%2520Condition=Near+Mint+or+Better">Search recent sold listings</a>
         </details>
       </li>
-      <li class="card" data-price="1298" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84497_in_1000x1000.jpg" aria-label="Open stock image of Croconaw 074/165">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/84497_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Croconaw</h2>
-          <p class="card-meta">Expedition<br>#074/165 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Photo review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/84497?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$12.98 Near Mint market reference for Croconaw 074/165 on TCGplayer">$12.98</a>
-      </li>
-      <li class="card" data-price="1211" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87316_in_1000x1000.jpg" aria-label="Open stock image of Meowth 42/95">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87316_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Meowth</h2>
-          <p class="card-meta">Team Magma vs Team Aqua<br>#42/95 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87316?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$12.11 Near Mint market reference for Meowth 42/95 on TCGplayer">$12.11</a>
-      </li>
-      <li class="card" data-price="468" data-difference="true" data-availability="available">
+      <li class="card" data-price="468" data-difference="true">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44422_in_1000x1000.jpg" aria-label="Open stock image of Muk 13/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44422_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2235,7 +1920,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44422?Language=English&amp;Condition=Moderately+Played&amp;Printing=Unlimited+Holofoil" aria-label="$4.68 Moderately Played market reference for Muk 13/62 on TCGplayer">$4.68</a>
       </li>
-      <li class="card" data-price="719" data-difference="false" data-availability="available">
+      <li class="card" data-price="719" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/106528_in_1000x1000.jpg" aria-label="Open stock image of Magneton 26/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/106528_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2248,7 +1933,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/106528?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$7.19 Near Mint market reference for Magneton 26/62 on TCGplayer">$7.19</a>
       </li>
-      <li class="card" data-price="670" data-difference="false" data-availability="available">
+      <li class="card" data-price="670" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86472_in_1000x1000.jpg" aria-label="Open stock image of Kirlia RC9/RC25">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/86472_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2261,7 +1946,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/86472?Language=English&amp;Condition=Near+Mint&amp;Printing=Holofoil" aria-label="$6.70 Near Mint market reference for Kirlia RC9/RC25 on TCGplayer">$6.70</a>
       </li>
-      <li class="card" data-price="501" data-difference="false" data-availability="available">
+      <li class="card" data-price="501" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84645_in_1000x1000.jpg" aria-label="Open stock image of Dark Quilava 039/105">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84645_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2274,7 +1959,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84645?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$5.01 Near Mint market reference for Dark Quilava 039/105 on TCGplayer">$5.01</a>
       </li>
-      <li class="card" data-price="189" data-difference="false" data-availability="available">
+      <li class="card" data-price="189" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84204_in_1000x1000.jpg" aria-label="Open stock image of Charmander 50/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84204_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2287,7 +1972,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84204?Language=English&amp;Condition=Lightly+Played&amp;Printing=Unlimited" aria-label="$1.89 Lightly Played market reference for Charmander 50/82 on TCGplayer">$1.89</a>
       </li>
-      <li class="card" data-price="492" data-difference="false" data-availability="available">
+      <li class="card" data-price="492" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45163_in_1000x1000.jpg" aria-label="Open stock image of Pikachu 60/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45163_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2300,7 +1985,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45163?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$4.92 Near Mint market reference for Pikachu 60/64 on TCGplayer">$4.92</a>
       </li>
-      <li class="card" data-price="461" data-difference="false" data-availability="available">
+      <li class="card" data-price="461" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/106530_in_1000x1000.jpg" aria-label="Open stock image of Muk 28/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/106530_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2313,21 +1998,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/106530?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$4.61 Near Mint market reference for Muk 28/62 on TCGplayer">$4.61</a>
       </li>
-      <li class="card" data-price="370" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87606_in_1000x1000.jpg" aria-label="Open stock image of Mudkip 60/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87606_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Mudkip</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#60/109 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">Seller grade only</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87606?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.70 Near Mint market reference for Mudkip 60/109 on TCGplayer">$3.70</a>
-      </li>
-      <li class="card" data-price="366" data-difference="false" data-availability="available">
+      <li class="card" data-price="366" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89484_in_1000x1000.jpg" aria-label="Open stock image of Squirtle 68/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89484_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2340,7 +2011,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89484?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$3.66 Near Mint market reference for Squirtle 68/82 on TCGplayer">$3.66</a>
       </li>
-      <li class="card" data-price="310" data-difference="false" data-availability="available">
+      <li class="card" data-price="310" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42366_in_1000x1000.jpg" aria-label="Open stock image of Dewgong 025/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42366_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2353,7 +2024,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42366?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$3.10 Near Mint market reference for Dewgong 025/102 on TCGplayer">$3.10</a>
       </li>
-      <li class="card" data-price="463" data-difference="false" data-availability="available">
+      <li class="card" data-price="463" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42365_in_1000x1000.jpg" aria-label="Open stock image of Charmeleon 024/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42365_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2366,7 +2037,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42365?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$4.63 Near Mint market reference for Charmeleon 024/102 on TCGplayer">$4.63</a>
       </li>
-      <li class="card" data-price="291" data-difference="false" data-availability="available">
+      <li class="card" data-price="291" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42379_in_1000x1000.jpg" aria-label="Open stock image of Nidorino 037/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42379_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2379,7 +2050,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42379?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.91 Near Mint market reference for Nidorino 037/102 on TCGplayer">$2.91</a>
       </li>
-      <li class="card" data-price="291" data-difference="false" data-availability="available">
+      <li class="card" data-price="291" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42379_in_1000x1000.jpg" aria-label="Open stock image of Nidorino 037/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42379_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2392,7 +2063,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42379?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.91 Near Mint market reference for Nidorino 037/102 on TCGplayer">$2.91</a>
       </li>
-      <li class="card" data-price="269" data-difference="false" data-availability="available">
+      <li class="card" data-price="269" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87317_in_1000x1000.jpg" aria-label="Open stock image of Meowth 69/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87317_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2405,7 +2076,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87317?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.69 Near Mint market reference for Meowth 69/112 on TCGplayer">$2.69</a>
       </li>
-      <li class="card" data-price="259" data-difference="false" data-availability="available">
+      <li class="card" data-price="259" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_1000x1000.jpg" aria-label="Open stock image of Kadabra 032/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2418,7 +2089,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42374?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.59 Near Mint market reference for Kadabra 032/102 on TCGplayer">$2.59</a>
       </li>
-      <li class="card" data-price="259" data-difference="false" data-availability="available">
+      <li class="card" data-price="259" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_1000x1000.jpg" aria-label="Open stock image of Kadabra 032/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42374_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2431,7 +2102,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42374?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.59 Near Mint market reference for Kadabra 032/102 on TCGplayer">$2.59</a>
       </li>
-      <li class="card" data-price="227" data-difference="false" data-availability="available">
+      <li class="card" data-price="227" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45158_in_1000x1000.jpg" aria-label="Open stock image of Mankey 55/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45158_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2444,7 +2115,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45158?Language=English&amp;Condition=Near+Mint&amp;Printing=1st+Edition" aria-label="$2.27 Near Mint market reference for Mankey 55/64 on TCGplayer">$2.27</a>
       </li>
-      <li class="card" data-price="227" data-difference="false" data-availability="available">
+      <li class="card" data-price="227" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg" aria-label="Open stock image of Poliwhirl 038/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42380_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2457,7 +2128,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42380?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.27 Near Mint market reference for Poliwhirl 038/102 on TCGplayer">$2.27</a>
       </li>
-      <li class="card" data-price="253" data-difference="false" data-availability="available">
+      <li class="card" data-price="253" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84618_in_1000x1000.jpg" aria-label="Open stock image of Dark Kadabra 39/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84618_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2470,7 +2141,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84618?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$2.53 Near Mint market reference for Dark Kadabra 39/82 on TCGplayer">$2.53</a>
       </li>
-      <li class="card" data-price="206" data-difference="false" data-availability="available">
+      <li class="card" data-price="206" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84226_in_1000x1000.jpg" aria-label="Open stock image of Charmeleon 31/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84226_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2483,7 +2154,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84226?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$2.06 Near Mint market reference for Charmeleon 31/112 on TCGplayer">$2.06</a>
       </li>
-      <li class="card" data-price="185" data-difference="false" data-availability="available">
+      <li class="card" data-price="185" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45162_in_1000x1000.jpg" aria-label="Open stock image of Paras 59/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45162_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2496,35 +2167,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45162?Language=English&amp;Condition=Near+Mint&amp;Printing=1st+Edition" aria-label="$1.85 Near Mint market reference for Paras 59/64 on TCGplayer">$1.85</a>
       </li>
-      <li class="card" data-price="191" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89949_in_1000x1000.jpg" aria-label="Open stock image of Torchic 73/109">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/89949_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Torchic</h2>
-          <p class="card-meta">Ruby and Sapphire<br>#73/109 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/89949?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.91 Near Mint market reference for Torchic 73/109 on TCGplayer">$1.91</a>
-      </li>
-      <li class="card" data-price="172" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/90034_in_1000x1000.jpg" aria-label="Open stock image of Treecko 80/97">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/90034_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Treecko</h2>
-          <p class="card-meta">Dragon<br>#80/97 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/90034?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.72 Near Mint market reference for Treecko 80/97 on TCGplayer">$1.72</a>
-      </li>
-      <li class="card" data-price="168" data-difference="false" data-availability="available">
+      <li class="card" data-price="168" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42526_in_1000x1000.jpg" aria-label="Open stock image of Wartortle 063/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42526_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2537,7 +2180,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42526?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.68 Near Mint market reference for Wartortle 063/130 on TCGplayer">$1.68</a>
       </li>
-      <li class="card" data-price="156" data-difference="false" data-availability="available">
+      <li class="card" data-price="156" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_1000x1000.jpg" aria-label="Open stock image of Weezing 45/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44447_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2550,7 +2193,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44447?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.56 Near Mint market reference for Weezing 45/62 on TCGplayer">$1.56</a>
       </li>
-      <li class="card" data-price="133" data-difference="false" data-availability="available">
+      <li class="card" data-price="133" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_1000x1000.jpg" aria-label="Open stock image of Golduck 35/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2563,7 +2206,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44437?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.33 Near Mint market reference for Golduck 35/62 on TCGplayer">$1.33</a>
       </li>
-      <li class="card" data-price="133" data-difference="false" data-availability="available">
+      <li class="card" data-price="133" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_1000x1000.jpg" aria-label="Open stock image of Golduck 35/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44437_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2576,7 +2219,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44437?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.33 Near Mint market reference for Golduck 35/62 on TCGplayer">$1.33</a>
       </li>
-      <li class="card" data-price="133" data-difference="false" data-availability="available">
+      <li class="card" data-price="133" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87155_in_1000x1000.jpg" aria-label="Open stock image of Manectric 38/107">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87155_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2589,7 +2232,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87155?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.33 Near Mint market reference for Manectric 38/107 on TCGplayer">$1.33</a>
       </li>
-      <li class="card" data-price="130" data-difference="false" data-availability="available">
+      <li class="card" data-price="130" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87744_in_1000x1000.jpg" aria-label="Open stock image of Nidorino 41/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87744_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2602,7 +2245,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87744?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.30 Near Mint market reference for Nidorino 41/112 on TCGplayer">$1.30</a>
       </li>
-      <li class="card" data-price="125" data-difference="false" data-availability="available">
+      <li class="card" data-price="125" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_1000x1000.jpg" aria-label="Open stock image of Magmar 39/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2615,7 +2258,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44441?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.25 Near Mint market reference for Magmar 39/62 on TCGplayer">$1.25</a>
       </li>
-      <li class="card" data-price="125" data-difference="false" data-availability="available">
+      <li class="card" data-price="125" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_1000x1000.jpg" aria-label="Open stock image of Magmar 39/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2628,7 +2271,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44441?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.25 Near Mint market reference for Magmar 39/62 on TCGplayer">$1.25</a>
       </li>
-      <li class="card" data-price="125" data-difference="false" data-availability="available">
+      <li class="card" data-price="125" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_1000x1000.jpg" aria-label="Open stock image of Magmar 39/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44441_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2641,7 +2284,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44441?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.25 Near Mint market reference for Magmar 39/62 on TCGplayer">$1.25</a>
       </li>
-      <li class="card" data-price="124" data-difference="false" data-availability="available">
+      <li class="card" data-price="124" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42405_in_1000x1000.jpg" aria-label="Open stock image of Ponyta 060/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42405_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2654,7 +2297,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42405?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.24 Near Mint market reference for Ponyta 060/102 on TCGplayer">$1.24</a>
       </li>
-      <li class="card" data-price="121" data-difference="false" data-availability="available">
+      <li class="card" data-price="121" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42506_in_1000x1000.jpg" aria-label="Open stock image of Haunter 043/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42506_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2667,7 +2310,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42506?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.21 Near Mint market reference for Haunter 043/130 on TCGplayer">$1.21</a>
       </li>
-      <li class="card" data-price="119" data-difference="false" data-availability="available">
+      <li class="card" data-price="119" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_1000x1000.jpg" aria-label="Open stock image of Golbat 36/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2680,7 +2323,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85793?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.19 Near Mint market reference for Golbat 36/101 on TCGplayer">$1.19</a>
       </li>
-      <li class="card" data-price="119" data-difference="false" data-availability="available">
+      <li class="card" data-price="119" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_1000x1000.jpg" aria-label="Open stock image of Golbat 36/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/85793_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2693,7 +2336,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/85793?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.19 Near Mint market reference for Golbat 36/101 on TCGplayer">$1.19</a>
       </li>
-      <li class="card" data-price="120" data-difference="false" data-availability="available">
+      <li class="card" data-price="120" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/86507_in_1000x1000.jpg" aria-label="Open stock image of Koga&#39;s Ekans 077/132">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/86507_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2706,7 +2349,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/86507?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.20 Near Mint market reference for Koga&#39;s Ekans 077/132 on TCGplayer">$1.20</a>
       </li>
-      <li class="card" data-price="118" data-difference="false" data-availability="available">
+      <li class="card" data-price="118" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42520_in_1000x1000.jpg" aria-label="Open stock image of Poliwhirl 057/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42520_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2719,7 +2362,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42520?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.18 Near Mint market reference for Poliwhirl 057/130 on TCGplayer">$1.18</a>
       </li>
-      <li class="card" data-price="115" data-difference="false" data-availability="available">
+      <li class="card" data-price="115" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42376_in_1000x1000.jpg" aria-label="Open stock image of Machoke 034/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42376_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2732,7 +2375,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42376?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.15 Near Mint market reference for Machoke 034/102 on TCGplayer">$1.15</a>
       </li>
-      <li class="card" data-price="115" data-difference="false" data-availability="available">
+      <li class="card" data-price="115" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42376_in_1000x1000.jpg" aria-label="Open stock image of Machoke 034/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42376_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2745,7 +2388,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42376?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$1.15 Near Mint market reference for Machoke 034/102 on TCGplayer">$1.15</a>
       </li>
-      <li class="card" data-price="109" data-difference="false" data-availability="available">
+      <li class="card" data-price="109" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_1000x1000.jpg" aria-label="Open stock image of Sandslash 41/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44443_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2758,7 +2401,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44443?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.09 Near Mint market reference for Sandslash 41/62 on TCGplayer">$1.09</a>
       </li>
-      <li class="card" data-price="105" data-difference="false" data-availability="available">
+      <li class="card" data-price="105" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_1000x1000.jpg" aria-label="Open stock image of Graveler 37/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2771,7 +2414,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44439?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.05 Near Mint market reference for Graveler 37/62 on TCGplayer">$1.05</a>
       </li>
-      <li class="card" data-price="105" data-difference="false" data-availability="available">
+      <li class="card" data-price="105" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_1000x1000.jpg" aria-label="Open stock image of Graveler 37/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2784,7 +2427,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44439?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.05 Near Mint market reference for Graveler 37/62 on TCGplayer">$1.05</a>
       </li>
-      <li class="card" data-price="105" data-difference="false" data-availability="available">
+      <li class="card" data-price="105" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_1000x1000.jpg" aria-label="Open stock image of Graveler 37/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44439_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2797,7 +2440,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44439?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.05 Near Mint market reference for Graveler 37/62 on TCGplayer">$1.05</a>
       </li>
-      <li class="card" data-price="101" data-difference="false" data-availability="available">
+      <li class="card" data-price="101" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45159_in_1000x1000.jpg" aria-label="Open stock image of Meowth 56/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45159_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2810,7 +2453,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45159?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$1.01 Near Mint market reference for Meowth 56/64 on TCGplayer">$1.01</a>
       </li>
-      <li class="card" data-price="95" data-difference="false" data-availability="available">
+      <li class="card" data-price="95" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42508_in_1000x1000.jpg" aria-label="Open stock image of Jynx 045/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42508_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2823,21 +2466,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42508?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.95 Near Mint market reference for Jynx 045/130 on TCGplayer">$0.95</a>
       </li>
-      <li class="card" data-price="92" data-difference="false" data-availability="lot-e3-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89436_in_1000x1000.jpg" aria-label="Open stock image of Spearow 81/100">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/89436_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Spearow</h2>
-          <p class="card-meta">Sandstorm<br>#81/100 · Normal</p>
-          <p class="stock-status">Draft lot E3-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/89436?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.92 Near Mint market reference for Spearow 81/100 on TCGplayer">$0.92</a>
-      </li>
-      <li class="card" data-price="91" data-difference="false" data-availability="available">
+      <li class="card" data-price="91" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42413_in_1000x1000.jpg" aria-label="Open stock image of Vulpix 068/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42413_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2850,7 +2479,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42413?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.91 Near Mint market reference for Vulpix 068/102 on TCGplayer">$0.91</a>
       </li>
-      <li class="card" data-price="83" data-difference="false" data-availability="available">
+      <li class="card" data-price="83" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42545_in_1000x1000.jpg" aria-label="Open stock image of Starmie 094/130">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42545_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2863,7 +2492,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42545?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.83 Near Mint market reference for Starmie 094/130 on TCGplayer">$0.83</a>
       </li>
-      <li class="card" data-price="82" data-difference="false" data-availability="available">
+      <li class="card" data-price="82" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88281_in_1000x1000.jpg" aria-label="Open stock image of Ponyta 64/82">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88281_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2876,7 +2505,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88281?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.82 Near Mint market reference for Ponyta 64/82 on TCGplayer">$0.82</a>
       </li>
-      <li class="card" data-price="78" data-difference="false" data-availability="available">
+      <li class="card" data-price="78" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42406_in_1000x1000.jpg" aria-label="Open stock image of Rattata 061/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42406_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2889,7 +2518,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42406?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.78 Near Mint market reference for Rattata 061/102 on TCGplayer">$0.78</a>
       </li>
-      <li class="card" data-price="87" data-difference="false" data-availability="available">
+      <li class="card" data-price="87" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45140_in_1000x1000.jpg" aria-label="Open stock image of Gloom 37/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45140_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2902,7 +2531,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45140?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.87 Near Mint market reference for Gloom 37/64 on TCGplayer">$0.87</a>
       </li>
-      <li class="card" data-price="72" data-difference="false" data-availability="available">
+      <li class="card" data-price="72" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45151_in_1000x1000.jpg" aria-label="Open stock image of Weepinbell 48/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45151_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2915,7 +2544,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45151?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.72 Near Mint market reference for Weepinbell 48/64 on TCGplayer">$0.72</a>
       </li>
-      <li class="card" data-price="67" data-difference="false" data-availability="available">
+      <li class="card" data-price="67" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87726_in_1000x1000.jpg" aria-label="Open stock image of Nidoran M 71/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/87726_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2928,7 +2557,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/87726?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.67 Near Mint market reference for Nidoran M 71/112 on TCGplayer">$0.67</a>
       </li>
-      <li class="card" data-price="69" data-difference="false" data-availability="available">
+      <li class="card" data-price="69" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42409_in_1000x1000.jpg" aria-label="Open stock image of Starmie 064/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42409_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2941,7 +2570,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42409?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.69 Near Mint market reference for Starmie 064/102 on TCGplayer">$0.69</a>
       </li>
-      <li class="card" data-price="68" data-difference="false" data-availability="available">
+      <li class="card" data-price="68" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44457_in_1000x1000.jpg" aria-label="Open stock image of Slowpoke 55/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44457_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2954,7 +2583,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44457?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.68 Near Mint market reference for Slowpoke 55/62 on TCGplayer">$0.68</a>
       </li>
-      <li class="card" data-price="79" data-difference="false" data-availability="available">
+      <li class="card" data-price="79" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/42395_in_1000x1000.jpg" aria-label="Open stock image of Koffing 051/102">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/42395_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2967,7 +2596,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/42395?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.79 Near Mint market reference for Koffing 051/102 on TCGplayer">$0.79</a>
       </li>
-      <li class="card" data-price="63" data-difference="false" data-availability="available">
+      <li class="card" data-price="63" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/90770_in_1000x1000.jpg" aria-label="Open stock image of Zubat 83/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/90770_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2980,7 +2609,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/90770?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.63 Near Mint market reference for Zubat 83/101 on TCGplayer">$0.63</a>
       </li>
-      <li class="card" data-price="60" data-difference="false" data-availability="available">
+      <li class="card" data-price="60" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89819_in_1000x1000.jpg" aria-label="Open stock image of Team Magma&#39;s Aron 58/95">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89819_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -2993,21 +2622,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89819?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.60 Near Mint market reference for Team Magma&#39;s Aron 58/95 on TCGplayer">$0.60</a>
       </li>
-      <li class="card" data-price="58" data-difference="false" data-availability="lot-e2-1" hidden>
-        <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/87101_in_1000x1000.jpg" aria-label="Open stock image of Magneton 35/97">
-          <img src="https://tcgplayer-cdn.tcgplayer.com/product/87101_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
-        </a>
-        <div>
-          <h2 class="card-name">Magneton</h2>
-          <p class="card-meta">Dragon<br>#35/97 · Normal</p>
-          <p class="stock-status">Draft lot E2-1</p>
-        </div>
-        <div class="card-condition">
-          <p><strong>Near Mint</strong> <span class="grade-source">In-person review</span></p>
-        </div>
-        <a class="card-price" href="https://www.tcgplayer.com/product/87101?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.58 Near Mint market reference for Magneton 35/97 on TCGplayer">$0.58</a>
-      </li>
-      <li class="card" data-price="56" data-difference="false" data-availability="available">
+      <li class="card" data-price="56" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84861_in_1000x1000.jpg" aria-label="Open stock image of Doduo 62/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84861_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3020,7 +2635,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84861?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.56 Near Mint market reference for Doduo 62/112 on TCGplayer">$0.56</a>
       </li>
-      <li class="card" data-price="54" data-difference="false" data-availability="available">
+      <li class="card" data-price="54" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/89439_in_1000x1000.jpg" aria-label="Open stock image of Spearow 81/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/89439_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3033,7 +2648,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/89439?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.54 Near Mint market reference for Spearow 81/112 on TCGplayer">$0.54</a>
       </li>
-      <li class="card" data-price="46" data-difference="false" data-availability="available">
+      <li class="card" data-price="46" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45161_in_1000x1000.jpg" aria-label="Open stock image of Oddish 58/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45161_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3046,7 +2661,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45161?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.46 Near Mint market reference for Oddish 58/64 on TCGplayer">$0.46</a>
       </li>
-      <li class="card" data-price="43" data-difference="false" data-availability="available">
+      <li class="card" data-price="43" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45162_in_1000x1000.jpg" aria-label="Open stock image of Paras 59/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45162_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3059,7 +2674,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45162?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.43 Near Mint market reference for Paras 59/64 on TCGplayer">$0.43</a>
       </li>
-      <li class="card" data-price="58" data-difference="false" data-availability="available">
+      <li class="card" data-price="58" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/44448_in_1000x1000.jpg" aria-label="Open stock image of Ekans 46/62">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/44448_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3072,7 +2687,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/44448?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.58 Near Mint market reference for Ekans 46/62 on TCGplayer">$0.58</a>
       </li>
-      <li class="card" data-price="44" data-difference="false" data-availability="available">
+      <li class="card" data-price="44" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45158_in_1000x1000.jpg" aria-label="Open stock image of Mankey 55/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45158_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3085,7 +2700,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45158?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.44 Near Mint market reference for Mankey 55/64 on TCGplayer">$0.44</a>
       </li>
-      <li class="card" data-price="40" data-difference="false" data-availability="available">
+      <li class="card" data-price="40" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/88615_in_1000x1000.jpg" aria-label="Open stock image of Rattata 77/112">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/88615_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3098,7 +2713,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/88615?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.40 Near Mint market reference for Rattata 77/112 on TCGplayer">$0.40</a>
       </li>
-      <li class="card" data-price="43" data-difference="false" data-availability="available">
+      <li class="card" data-price="43" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/45165_in_1000x1000.jpg" aria-label="Open stock image of Spearow 62/64">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/45165_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3111,7 +2726,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/45165?Language=English&amp;Condition=Near+Mint&amp;Printing=Unlimited" aria-label="$0.43 Near Mint market reference for Spearow 62/64 on TCGplayer">$0.43</a>
       </li>
-      <li class="card" data-price="33" data-difference="false" data-availability="available">
+      <li class="card" data-price="33" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/84860_in_1000x1000.jpg" aria-label="Open stock image of Doduo 60/101">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/84860_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3124,7 +2739,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/84860?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.33 Near Mint market reference for Doduo 60/101 on TCGplayer">$0.33</a>
       </li>
-      <li class="card" data-price="35" data-difference="false" data-availability="available">
+      <li class="card" data-price="35" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/126967_in_1000x1000.jpg" aria-label="Open stock image of Dragonair 95/149">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/126967_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3137,7 +2752,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/126967?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.35 Near Mint market reference for Dragonair 95/149 on TCGplayer">$0.35</a>
       </li>
-      <li class="card" data-price="31" data-difference="false" data-availability="available">
+      <li class="card" data-price="31" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/92210_in_1000x1000.jpg" aria-label="Open stock image of Drowzee 35/111">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/92210_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3150,7 +2765,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/92210?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.31 Near Mint market reference for Drowzee 35/111 on TCGplayer">$0.31</a>
       </li>
-      <li class="card" data-price="22" data-difference="false" data-availability="available">
+      <li class="card" data-price="22" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/126966_in_1000x1000.jpg" aria-label="Open stock image of Dratini 94/149">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/126966_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3163,7 +2778,7 @@
         </div>
         <a class="card-price" href="https://www.tcgplayer.com/product/126966?Language=English&amp;Condition=Near+Mint&amp;Printing=Normal" aria-label="$0.22 Near Mint market reference for Dratini 94/149 on TCGplayer">$0.22</a>
       </li>
-      <li class="card" data-price="16" data-difference="false" data-availability="available">
+      <li class="card" data-price="16" data-difference="false">
         <a class="card-art" href="https://tcgplayer-cdn.tcgplayer.com/product/121219_in_1000x1000.jpg" aria-label="Open stock image of Braviary 93/114">
           <img src="https://tcgplayer-cdn.tcgplayer.com/product/121219_in_400x400.jpg" alt="" width="200" height="279" decoding="async" loading="lazy">
         </a>
@@ -3182,7 +2797,6 @@
   <script>
     const reviewFilters = document.querySelector('.review-filters');
     const cardSearch = document.querySelector('#find-card');
-    const inventoryStatus = document.querySelector('#inventory-status');
     const differencesOnly = document.querySelector('#grade-differences');
     const noMatches = document.querySelector('#no-matches');
     const searchableCards = Array.from(document.querySelectorAll('#cards .card'), card => {
@@ -3193,22 +2807,17 @@
 
     function applyFilters() {
       const terms = cardSearch.value.trim().toLowerCase().split(/\s+/);
-      const view = inventoryStatus.value;
       let found = false;
       for (const { card, text } of searchableCards) {
         const matchesGrade = !differencesOnly.checked || card.dataset.difference === 'true';
-        const availability = card.dataset.availability;
-        const individualCard = availability === 'available' || availability === 'trade';
-        const matchesInventory = view === 'all' || (view === 'individual' && individualCard) || view === availability;
         const matchesSearch = terms.every(term => text.includes(term));
-        card.hidden = !(matchesGrade && matchesInventory && matchesSearch);
+        card.hidden = !(matchesGrade && matchesSearch);
         found ||= !card.hidden;
       }
       noMatches.hidden = found;
     }
 
     cardSearch.addEventListener('input', applyFilters);
-    inventoryStatus.addEventListener('change', applyFilters);
     differencesOnly.addEventListener('change', applyFilters);
     reviewFilters.hidden = false;
     applyFilters();
