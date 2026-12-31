@@ -86,14 +86,10 @@ html:has(#picks[open]) { overflow: hidden; }
   padding-left: max(.75rem, env(safe-area-inset-left));
 }
 
-.pick-panel-header,
-.pick-copy {
+.pick-panel-header {
   display: flex;
   align-items: center;
-  gap: .5rem 1rem;
-}
-
-.pick-panel-header {
+  gap: 1rem;
   justify-content: space-between;
   padding: .85rem .35rem;
   border-bottom: 1px solid #d6e0d8;
@@ -113,7 +109,14 @@ html:has(#picks[open]) { overflow: hidden; }
 
 .pick-instructions, #pick-storage-note, #copy-feedback { color: #41564a; }
 .pick-instructions { margin: 0 0 .65rem; font-size: .875rem; }
-.pick-copy { flex-wrap: wrap; }
+.pick-copy {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: .75rem;
+}
+
+#copy-feedback { font-size: .875rem; }
 
 #picks-empty, #pick-storage-note { margin-inline: .35rem; }
 #pick-items { margin: 0; padding: 0 .35rem; list-style: none; }

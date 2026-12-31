@@ -150,7 +150,7 @@
       return;
     }
     if (dialog.open && pickText.value === text) {
-      copyFeedback.textContent = 'Copied. Paste the list into your message.';
+      copyFeedback.textContent = 'Copied. Send to Devin.';
     }
   }
 
