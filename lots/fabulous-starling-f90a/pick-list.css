@@ -1,0 +1,220 @@
+.pick-page.picks-enabled {
+  padding-block-end: calc(4.5rem + env(safe-area-inset-bottom));
+}
+
+.pick-button {
+  min-height: 2.75rem;
+  padding: .45rem .75rem;
+  border: 1px solid #a7b9ae;
+  border-radius: .55rem;
+  background: #fff;
+  color: #19372e;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.pick-button:hover { border-color: #1d543f; }
+.pick-button:disabled { opacity: .55; cursor: default; }
+.pick-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+  margin-top: auto;
+}
+
+.pick-card-actions .card-price { align-self: center; margin-top: 0; }
+
+.pick-card-button {
+  display: grid;
+  flex: 0 0 2.75rem;
+  place-items: center;
+  padding: 0;
+}
+
+.pick-card-button.is-picked {
+  border-color: #d8b8af;
+  background: #f8ece7;
+  color: #68281f;
+}
+
+.pick-fab,
+.pick-primary {
+  border-color: #19372e;
+  background: #19372e;
+  color: #f5faf0;
+}
+
+.pick-fab {
+  position: fixed;
+  z-index: 1;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  padding-inline: 1.1rem;
+  border-radius: 100vmax;
+  box-shadow: 0 4px 16px #19372e3b;
+}
+
+html:has(#picks[open]) { overflow: hidden; }
+
+#picks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #f5faf0;
+  color: #192922;
+}
+
+.pick-panel {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(100%, 48rem);
+  height: 100%;
+  margin-inline: auto;
+  padding-top: env(safe-area-inset-top);
+  padding-right: max(.75rem, env(safe-area-inset-right));
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: max(.75rem, env(safe-area-inset-left));
+}
+
+.pick-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .85rem .35rem;
+  border-bottom: 1px solid #d6e0d8;
+}
+
+.pick-panel-header h2, #copy-feedback { margin: 0; }
+
+.pick-panel-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.pick-panel-footer {
+  padding: .75rem .35rem 1rem;
+  border-top: 1px solid #d6e0d8;
+}
+
+.pick-instructions, #pick-storage-note, #copy-feedback { color: #41564a; }
+.pick-instructions { margin: 0 0 .65rem; font-size: .875rem; }
+.pick-copy {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: .75rem;
+}
+
+#copy-feedback { font-size: .875rem; }
+
+#picks-empty, #pick-storage-note { margin-inline: .35rem; }
+#pick-items { margin: 0; padding: 0 .35rem; list-style: none; }
+#pick-items:empty { display: none; }
+
+#pick-items li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto 2.75rem;
+  align-items: center;
+  gap: clamp(.4rem, 2vw, .9rem);
+  padding-block: .65rem;
+}
+
+#pick-items li + li { border-top: 1px solid #d6e0d8; }
+
+.pick-thumbnail {
+  display: block;
+  width: clamp(2.5rem, 10vw, 3.25rem);
+  height: auto;
+  aspect-ratio: 200 / 279;
+  object-fit: contain;
+  border-radius: .2rem;
+  background: #e8eee8;
+}
+
+.pick-row-details {
+  display: grid;
+  gap: .18rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pick-row-name { line-height: 1.2; }
+.pick-row-meta, .pick-row-condition { color: #41564a; font-size: .8125rem; line-height: 1.3; }
+
+.pick-row-price {
+  color: #1d543f;
+  font-size: .9375rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.pick-remove {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+  color: #824238;
+}
+
+.pick-remove:hover, .pick-remove:focus-visible {
+  border-color: #d8b8af;
+  background: #f8ece7;
+  color: #68281f;
+}
+
+.pick-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.75rem;
+  align-items: start;
+  gap: .35rem;
+  margin-bottom: .65rem;
+  padding: .35rem;
+  border: 1px solid #a7b9ae;
+  border-radius: .55rem;
+  background: #fff;
+}
+
+#pick-text {
+  display: block;
+  width: 100%;
+  height: clamp(2.75rem, 16dvh, 6rem);
+  padding: .4rem .25rem;
+  overflow-y: auto;
+  resize: none;
+  border: 0;
+  border-radius: .25rem;
+  background: transparent;
+  color: inherit;
+  font: .875rem/1.45 ui-monospace, Consolas, monospace;
+}
+
+#copy-pick-preview {
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.pick-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
