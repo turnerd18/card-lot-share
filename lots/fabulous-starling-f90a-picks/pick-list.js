@@ -7,6 +7,8 @@
   const emptyMessage = document.querySelector('#picks-empty');
   const pickItems = document.querySelector('#pick-items');
   const rowTemplate = document.querySelector('#pick-row');
+  const plusIcon = document.querySelector('#pick-add-icon').content.firstElementChild;
+  const trashIcon = rowTemplate.content.querySelector('.pick-remove svg');
   const pickFeedback = document.querySelector('#pick-feedback');
   const panelFeedback = document.querySelector('#pick-panel-feedback');
   const copyButton = document.querySelector('#copy-picks');
@@ -26,14 +28,18 @@
     const variant = detail ? detail.slice(set.length + ' · '.length) : '';
     const meta = `${set} · #${number}${variant ? ` · ${variant}` : ''}`;
     const condition = card.querySelector('.card-condition strong').textContent.trim();
-    const price = card.querySelector('.card-price').textContent.trim();
+    const priceLink = card.querySelector('.card-price');
+    const price = priceLink.textContent.trim();
     const thumbnail = card.querySelector('.card-art img').getAttribute('src');
 
+    const actions = document.createElement('div');
+    actions.className = 'pick-card-actions';
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'pick-button pick-card-button';
     button.addEventListener('click', () => updatePick(id, !picks.has(id)));
-    card.append(button);
+    priceLink.before(actions);
+    actions.append(priceLink, button);
     cards.set(id, { line, button, name, meta, condition, price, thumbnail });
   }
 
@@ -59,7 +65,8 @@
     const { line, button } = cards.get(id);
     const picked = picks.has(id);
     const action = picked ? 'Remove pick' : 'Add to picks';
-    button.textContent = action;
+    button.replaceChildren((picked ? trashIcon : plusIcon).cloneNode(true));
+    button.title = action;
     button.setAttribute('aria-label', `${action}: ${line}`);
     button.classList.toggle('is-picked', picked);
   }

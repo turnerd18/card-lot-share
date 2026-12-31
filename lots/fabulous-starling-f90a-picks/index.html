@@ -7,9 +7,9 @@
   <meta name="description" content="Pokémon cards from the Fabulous Starling collection, available for individual sale.">
   <title>Fabulous Starling Pokémon cards · Card Lot Share</title>
   <link rel="stylesheet" href="../../styles.css?v=2">
-  <link rel="stylesheet" href="pick-list.css">
+  <link rel="stylesheet" href="pick-list.css?v=2">
   <script src="../../sort.js?v=2" defer></script>
-  <script src="pick-list.js" defer></script>
+  <script src="pick-list.js?v=2" defer></script>
   <style>
     .lot-header h1 { max-width: 20ch; }
     .review-filters { display: flex; flex-wrap: wrap; gap: .7rem 1rem; align-items: end; margin-bottom: 1rem; }
@@ -2728,6 +2728,12 @@
       <p id="pick-panel-feedback" class="pick-visually-hidden" role="status"></p>
     </div>
   </dialog>
+
+  <template id="pick-add-icon">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M12 5v14M5 12h14"/>
+    </svg>
+  </template>
 
   <template id="pick-row">
     <li>

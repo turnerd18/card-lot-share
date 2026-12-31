@@ -16,8 +16,28 @@
 
 .pick-button:hover { border-color: #1d543f; }
 .pick-button:disabled { opacity: .55; cursor: default; }
-.pick-card-button { margin-top: auto; }
-.pick-card-button.is-picked { background: #e2f3e9; border-color: #527568; }
+.pick-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+  margin-top: auto;
+}
+
+.pick-card-actions .card-price { align-self: center; margin-top: 0; }
+
+.pick-card-button {
+  display: grid;
+  flex: 0 0 2.75rem;
+  place-items: center;
+  padding: 0;
+}
+
+.pick-card-button.is-picked {
+  border-color: #d8b8af;
+  background: #f8ece7;
+  color: #68281f;
+}
 
 .pick-fab,
 .pick-primary {
